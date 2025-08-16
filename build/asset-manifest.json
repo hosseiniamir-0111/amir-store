@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/amir-store/static/css/main.5034039f.css",
+    "main.js": "/amir-store/static/js/main.72457313.js",
+    "static/js/453.86eaff06.chunk.js": "/amir-store/static/js/453.86eaff06.chunk.js",
+    "index.html": "/amir-store/index.html",
+    "main.5034039f.css.map": "/amir-store/static/css/main.5034039f.css.map",
+    "main.72457313.js.map": "/amir-store/static/js/main.72457313.js.map",
+    "453.86eaff06.chunk.js.map": "/amir-store/static/js/453.86eaff06.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5034039f.css",
+    "static/js/main.72457313.js"
+  ]
+}
